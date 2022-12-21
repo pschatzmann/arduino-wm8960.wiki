@@ -2,13 +2,16 @@ Func   | Module     | ESP32 Audio Tools
 -------|------------|-----------------------------------
 5V     | 5V  	    | 
 GND    | GND	    | GND
-SDA    | GPIO 2/SDA | GPIO 21  
-SCL    | GPIO 3/SCL | GPIO 22 
+SDA    | GPIO 2/SDA | GPIO 19  
+SCL    | GPIO 3/SCL | GPIO 21 
 CLK    | GPIO 18    | GPIO 14
 LRCLK  | GPIO 19    | GPIO 15
 DAC    | GPIO 21    | GPIO 22
 ADC    | GPIO 20    | GPIO 32
 Button | GPIO 17    | -
+
+I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools
+
 
 __Rasperry PI Zero Module Pins__
 
