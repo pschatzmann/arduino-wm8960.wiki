@@ -1,1 +1,1 @@
-Welcome to the arduino-wm8960 wiki!
+- [Pin Connections](https://github.com/pschatzmann/arduino-wm8960/wiki/Pins-Connections)
