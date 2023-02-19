@@ -1,4 +1,4 @@
-![WM8960](docs/img/WM8960.jpeg)
+![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg)
 
 Func   | Module | Description
 -------|--------|-----------------------------------
