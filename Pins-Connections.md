@@ -1,3 +1,4 @@
+## PI WM8960 Hat 
 ![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg)
 
 ### Pins
@@ -32,6 +33,7 @@ DAC    | GPIO 21    | GPIO 22
 ADC    | GPIO 20    | GPIO 32
 Button | GPIO 17    | -
 
+## WM8960 Audio Board 
 
 ![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg)
 
