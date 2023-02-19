@@ -6,8 +6,8 @@ Func   | Module | Description
 -------|--------|-----------------------------------
 5V     | 5V	    | Power positive (5V power input)
 GND	   | GND	| Power Ground
-SDA	   | GPIO2/SDA | I2C data input
-SCL	   | GPIO3/SCL | I2C clock Input
+SDA	   | GPIO2 | I2C data input
+SCL	   | GPIO3 | I2C clock Input
 CLK	   | GPIO18	| I2S bit clock input
 LRCLK  | GPIO19	| I2S frame clock input
 DAC	   | GPIO21	| I2S serial data output
