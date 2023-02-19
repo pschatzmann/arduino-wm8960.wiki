@@ -12,6 +12,7 @@ DAC	   | P21	| I2S serial data output
 ADC	   | P20	| I2S serial data input
 Button | P17	| Configurable Button
 
+I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
 Func   | Module     | ESP32 Audio Tools
 -------|------------|-----------------------------------
@@ -25,7 +26,6 @@ DAC    | GPIO 21    | GPIO 22
 ADC    | GPIO 20    | GPIO 32
 Button | GPIO 17    | -
 
-I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools
 
 
 __Rasperry PI Zero Module Pins__
