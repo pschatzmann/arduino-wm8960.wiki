@@ -1,5 +1,6 @@
 ![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/WM8960.jpeg)
 
+### Pins
 Func   | Module | Description
 -------|--------|-----------------------------------
 5V     | 5V	    | Power positive (5V power input)
@@ -12,6 +13,7 @@ DAC	   | P21	| I2S serial data output
 ADC	   | P20	| I2S serial data input
 Button | P17	| Configurable Button
 
+## Connections
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
 Func   | Module     | ESP32 Audio Tools
