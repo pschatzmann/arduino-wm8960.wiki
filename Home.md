@@ -1,1 +1,2 @@
 - [Boards and Pin Connections](https://github.com/pschatzmann/arduino-wm8960/wiki/Pins-Connections)
+- [A simple example](https://www.pschatzmann.ch/home/2023/02/19/supporting-wm8960-audio-boards/)
