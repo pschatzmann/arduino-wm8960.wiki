@@ -33,4 +33,5 @@ ADC    | GPIO 20    | GPIO 32
 Button | GPIO 17    | -
 
 
+![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg)
 
