@@ -13,6 +13,10 @@ DAC	   | P21	| I2S serial data output
 ADC	   | P20	| I2S serial data input
 Button | P17	| Configurable Button
 
+__Rasperry PI Zero Module Pins__
+
+<img src="https://www.pschatzmann.ch/wp-content/uploads/2022/12/Screen-Shot-2022-12-21-at-12.06.52.png" width="200">
+
 ## Connections
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
@@ -30,6 +34,3 @@ Button | GPIO 17    | -
 
 
 
-__Rasperry PI Zero Module Pins__
-
-<img src="https://www.pschatzmann.ch/wp-content/uploads/2022/12/Screen-Shot-2022-12-21-at-12.06.52.png" width="200">
