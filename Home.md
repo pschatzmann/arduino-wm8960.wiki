@@ -1,1 +1,1 @@
-- [Pin Connections](https://github.com/pschatzmann/arduino-wm8960/wiki/Pins-Connections)
+- [Boards and Pin Connections](https://github.com/pschatzmann/arduino-wm8960/wiki/Pins-Connections)
