@@ -1,3 +1,18 @@
+![WM8960](docs/img/WM8960.jpeg)
+
+Func   | Module | Description
+-------|--------|-----------------------------------
+5V     | 5V	    | Power positive (5V power input)
+GND	   | GND	| Power Ground
+SDA	   | P2/SDA | I2C data input
+SCL	   | P3/SCL | I2C clock Input
+CLK	   | P18	| I2S bit clock input
+LRCLK  | P19	| I2S frame clock input
+DAC	   | P21	| I2S serial data output
+ADC	   | P20	| I2S serial data input
+Button | P17	| Configurable Button
+
+
 Func   | Module     | ESP32 Audio Tools
 -------|------------|-----------------------------------
 5V     | 5V  	    | 
