@@ -6,13 +6,13 @@ Func   | Module | Description
 -------|--------|-----------------------------------
 5V     | 5V	    | Power positive (5V power input)
 GND	   | GND	| Power Ground
-SDA	   | P2/SDA | I2C data input
-SCL	   | P3/SCL | I2C clock Input
-CLK	   | P18	| I2S bit clock input
-LRCLK  | P19	| I2S frame clock input
-DAC	   | P21	| I2S serial data output
-ADC	   | P20	| I2S serial data input
-Button | P17	| Configurable Button
+SDA	   | GPIO2/SDA | I2C data input
+SCL	   | GPIO3/SCL | I2C clock Input
+CLK	   | GPIO18	| I2S bit clock input
+LRCLK  | GPIO19	| I2S frame clock input
+DAC	   | GPIO21	| I2S serial data output
+ADC	   | GPIO20	| I2S serial data input
+Button | GPIO17	| Configurable Button
 
 __Rasperry PI Zero Module Pins__
 
