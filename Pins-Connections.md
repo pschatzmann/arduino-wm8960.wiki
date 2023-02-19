@@ -18,7 +18,7 @@ __Rasperry PI Zero Module Pins__
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2022/12/Screen-Shot-2022-12-21-at-12.06.52.png" width="200">
 
-## Connections
+### Connections
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
 Func   | Module     | ESP32 Audio Tools
@@ -36,4 +36,17 @@ Button | GPIO 17    | -
 ## WM8960 Audio Board 
 
 ![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg)
+
+I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
+
+Func   | Module     | ESP32 Audio Tools
+-------|------------|-----------------------------------
+5V     | 5V  	    | 
+GND    | GND	    | GND
+SDA    | SDA        | GPIO 19  
+SCL    | SCL        | GPIO 21 
+CLK    | CLK        | GPIO 14
+LRCLK  | WS         | GPIO 15
+DAC    | RXSDA      | GPIO 22
+ADC    | TXSDA      | GPIO 32
 
