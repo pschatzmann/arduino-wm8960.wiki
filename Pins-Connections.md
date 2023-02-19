@@ -35,7 +35,7 @@ Button | GPIO 17    | -
 
 ## WM8960 Audio Board 
 
-![WM8960](https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg)
+<img src="https://pschatzmann.github.io/arduino-wm8960/docs/img/wm8960-audio-board.jpeg" width="400" />
 
 I suggest to use Wire.begin(19,21); to avoid any conflicts with the I2S pins used by the AudioTools:
 
